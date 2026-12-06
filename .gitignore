@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+tests/out/
+tests/transcript.png
+tests/download_ui.png
+assets/chevron_down.svg
+assets/icon.iconset/
+build/
+dist/
+*.egg-info/
+.DS_Store
